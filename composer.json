@@ -1,0 +1,16 @@
+{
+    "name": "surden/neuwiki",
+    "description": "A fast PHP based Wiki software.",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "xSurden",
+            "email": "hi@surden.me"
+        }
+    ],
+    "require": {}
+}
