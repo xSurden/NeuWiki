@@ -1,5 +1,5 @@
 # NeuWiki - a fast PHP based Wiki software.
-A fast, PHP based wiki software. Reading directly from .md files, parse, and display. With instant linking.
+A fast, PHP based wiki software. Reading directly from .md files, parse, and display.
 
 # Software / architecture
 Pure PHP + Composer + MVC. 
