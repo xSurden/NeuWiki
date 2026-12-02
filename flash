@@ -1,0 +1,33 @@
+<?php
+    declare(strict_types=1);
+
+    define('WEBROOT', realpath(__DIR__ . '/public') ?: __DIR__ . '/public');
+
+    spl_autoload_register(static function (string $class): void {
+        $relative = str_replace('\\', '/', $class);
+        // Adjust if your base namespace maps to a subdirectory
+        $file = __DIR__ . '/' . $relative . '.php';
+        if (is_file($file)) {
+            require $file;
+        }
+    });
+
+    $spec = $argv[1] ?? '';
+    if (!str_contains($spec, ':')) {
+        fwrite(STDERR, "Usage: php cli.php <namespace_or_class:method>\n");
+        exit(1);
+    }
+
+    [$target, $method] = explode(':', $spec, 2);
+    $class = 'App\\Web\\' . ucfirst($target);
+
+    if (!class_exists($class) || !method_exists($class, $method)) {
+        fwrite(STDERR, "Unknown command or method: {$spec}\n");
+        exit(1);
+    }
+
+    $instance = new $class();
+    $output = $instance->$method();
+
+    echo $output . PHP_EOL;
+    exit(0);
