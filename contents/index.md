@@ -51,7 +51,7 @@ There are two kinds of realm world:
 | [The Studio page](realms/studio-page/the-studio-page) | The tabs of a realm's page on the portal. |
 | [The Realm tab](realms/studio-page/realm-tab) | Name, summary, description, icon, category and listing. |
 | [World settings](realms/studio-page/world-settings) | Time, weather, PvP, hunger, gamemode, game rules and players per copy. |
-| [Upgrades](realms/studio-page/upgrades) | Levels for bigger builds and more players; normal-world size. |
+| [Upgrades](realms/studio-page/upgrades) | How big your realm is, levels for bigger builds and more players, and normal-world size. |
 | [Products and sales](realms/studio-page/products) | Selling passes and items for coins, testing, getting paid and refunds. |
 
 ### Building
@@ -115,6 +115,8 @@ Add these with signs in the Studio copy and settings on the portal, with no code
 | Make things happen with code | [Scripting overview](realms/scripting/overview) |
 | Let players play it | [Publishing and versions](realms/publishing/publishing-and-versions) |
 | Get more room or players | [Upgrades](realms/studio-page/upgrades) |
+| See how big my realm is | [How big your realm is](realms/studio-page/upgrades#how-big-your-realm-is) |
+| Change the gamemode players get | [World settings](realms/studio-page/world-settings#the-gamemode) |
 | Make a button, lever, pressure plate or villager do something | [Triggers](realms/scripting/triggers#buttons-levers-and-pressure-plates) |
 | Sell a VIP pass or extra lives | [Products and sales](realms/studio-page/products) |
 | Keep players' coins or progress between visits | [Saved variables](realms/scripting/variables-and-functions#saved-variables-persistentdataservice) |

@@ -30,7 +30,8 @@ Normal worlds can't take a `.schem`.
 
 ## The Upload a world tab
 
-- The draft's **size**, its **spawn** and its **regions**.
+- **How big the realm is**, for the draft and the published version, against its level. See [How big your realm is](../studio-page/upgrades#how-big-your-realm-is).
+- The draft's **spawn** and its **regions**.
 - A **3D model** of the draft to look around in.
 - **Replace the draft with a WorldEdit schematic**.
 - The **last 20 draft saves**, each with who saved it and when, and **Go back to this save**.

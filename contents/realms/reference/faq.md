@@ -14,10 +14,16 @@ That's the realm's border, set by its [level](../studio-page/upgrades) (or a nor
 **My `.schem` upload was refused.**
 It's wider or has more blocks than the realm's level allows. Upgrade the realm, or make the build smaller.
 
+**How big is my realm?**
+The **Upload a world** and **Upgrade** tabs show it at the top, for the draft and the published version, against what the realm's level allows. See [How big your realm is](../studio-page/upgrades#how-big-your-realm-is).
+
 **Can I teleport a friend into my realm?**
 No. `/tp`, `/tpa` and following don't work into realms. Friends in the studio use `/studio`; players use `/explore` once it's published.
 
 ## Playing
+
+**Players wait on a "Building..." bar before my realm opens.**
+The first player to pick a realm gets a fresh copy, built a little at a time so the server never lags, with a **Building (realm)... 42%** boss bar. Anyone who picks it meanwhile joins the same copy. Bigger realms take longer, so keep an eye on [how big yours is](../studio-page/upgrades#how-big-your-realm-is).
 
 **Players can't break blocks.**
 In a build, nobody but the studio changes blocks, in any gamemode. Use a [normal world](../building/normal-worlds) if players should mine and build.
@@ -40,7 +46,7 @@ A loop did too much without a `wait`. Add `wait 1 tick` inside it. See [Limits](
 Publish. A publish that only changes scripts reaches players already in the realm too.
 
 **Do variables save between visits?**
-Not yet. `player`, `session` and `realm` variables last for one visit to one copy.
+Only ones declared under `PersistentDataService:`, which are kept for each player for good. Every other `player`, `session` and `realm` variable lasts for one visit to one copy. See [Saved variables](../scripting/variables-and-functions#saved-variables-persistentdataservice).
 
 ## Products
 
@@ -51,7 +57,7 @@ That's a test purchase. Nobody in the studio (or a developer of the realm) pays 
 Check these:
 - The key in `prompt purchase player "50_shards"` must match a product on the **Products** tab exactly. If it doesn't, the player is told "(realm) doesn't sell that right now" and no menu opens. A product that's switched off counts as missing too.
 - A gamepass the player already owns isn't offered again.
-- Look under **Errors while running** on the **Scripts** page. A message saying RealmsRuntime doesn't know "purchase" means the Realms server runs an old RealmsRuntime. Its console shows `RealmsRuntime 1.4.0 is running` when it's up to date.
+- Look under **Errors while running** on the **Scripts** page. A message saying RealmsRuntime doesn't know "purchase" means the Realms server runs an old RealmsRuntime. Its console shows `RealmsRuntime 1.5.0 is running` (or newer) when it's up to date.
 
 **When do I get the coins from a sale?**
 48 hours after it, less a 10% network fee. They go to the realm's Owner.
@@ -62,7 +68,7 @@ Check these:
 Check for script errors, problems listed on **World settings** (checkpoints, teleporters, spawners), and whether it was published in the last 5 minutes. Only Admins and the Owner publish.
 
 **Players are still on the old version after I published.**
-Players already in a copy keep the version they're on until they leave. Tick **Restart its copies now** when publishing, or press **Restart all instances** at the top of the realm's Studio page. See [Restarting and closing copies](../publishing/publishing-and-versions#restarting-and-closing-copies).
+Players already in a copy keep the version they're on until they leave. Tick **Restart its copies now** when publishing, or open **Instances** at the top of the realm's Studio page and press **Restart all instances**. See [Restarting and closing copies](../publishing/publishing-and-versions#restarting-and-closing-copies).
 
 **Do script variables survive a restart?**
 Only saved ones. Variables under `PersistentDataService:` are kept for each player for good; every other variable starts again in each copy. See [Saved variables](../scripting/variables-and-functions#saved-variables-persistentdataservice).

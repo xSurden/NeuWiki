@@ -47,7 +47,7 @@ A realm can be published once every **5 minutes** by default, since each publish
 
 ## Restarting and closing copies
 
-Admins and the Owner can restart or close every loaded copy of the realm at once, with **Restart all instances** and **Close all instances** at the top of every tab of its Studio page. It shows how many copies are loaded and how many players are in them. This includes the Studio copy.
+Admins and the Owner can restart or close every loaded copy of the realm at once, with **Restart all instances** and **Close all instances**. They're folded away under **Instances** at the top of every tab of its Studio page, which shows how many copies are loaded and how many players are in them (open it to see the buttons). This includes the Studio copy.
 
 | Button | What happens |
 | --- | --- |
