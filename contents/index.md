@@ -83,7 +83,8 @@ Add these with signs in the Studio copy and settings on the portal, with no code
 | [Language basics](realms/scripting/language-basics) | Lines, indentation, text, colours, comments and maths. |
 | [Triggers](realms/scripting/triggers) | When code runs: `on join`, `on checkpoint`, `every 2 seconds`... |
 | [Statements](realms/scripting/statements) | What code does: `send`, `teleport`, `give`, `spawn`, `prompt purchase`, `if`, `wait`... |
-| [Variables and functions](realms/scripting/variables-and-functions) | Keeping values, saving them for good (`PersistentDataService`), built-in functions and your own. |
+| [Variables and functions](realms/scripting/variables-and-functions) | Keeping values, built-in functions and your own. |
+| [Persistent data](realms/scripting/persistent-data) | Saving players' values for good with `PersistentDataService`: coins, levels, best times. |
 | [Limits](realms/scripting/limits) | How much a script can do each tick. |
 | [Examples](realms/scripting/examples) | Whole scripts to copy. |
 
@@ -119,7 +120,7 @@ Add these with signs in the Studio copy and settings on the portal, with no code
 | Change the gamemode players get | [World settings](realms/studio-page/world-settings#the-gamemode) |
 | Make a button, lever, pressure plate or villager do something | [Triggers](realms/scripting/triggers#buttons-levers-and-pressure-plates) |
 | Sell a VIP pass or extra lives | [Products and sales](realms/studio-page/products) |
-| Keep players' coins or progress between visits | [Saved variables](realms/scripting/variables-and-functions#saved-variables-persistentdataservice) |
+| Keep players' coins or progress between visits | [Persistent data](realms/scripting/persistent-data) |
 | Let players keep their items between visits | [Game rules](realms/studio-page/world-settings#game-rules) |
 | Turn on mob spawning, fire or fall damage | [Game rules](realms/studio-page/world-settings#game-rules) |
 
@@ -156,6 +157,7 @@ developers/
     │   ├── triggers
     │   ├── statements
     │   ├── variables-and-functions
+    │   ├── persistent-data
     │   ├── limits
     │   └── examples
     ├── publishing/

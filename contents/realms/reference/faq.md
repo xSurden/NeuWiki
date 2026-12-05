@@ -46,7 +46,7 @@ A loop did too much without a `wait`. Add `wait 1 tick` inside it. See [Limits](
 Publish. A publish that only changes scripts reaches players already in the realm too.
 
 **Do variables save between visits?**
-Only ones declared under `PersistentDataService:`, which are kept for each player for good. Every other `player`, `session` and `realm` variable lasts for one visit to one copy. See [Saved variables](../scripting/variables-and-functions#saved-variables-persistentdataservice).
+Only ones declared under `PersistentDataService:`, which are kept for each player for good. Every other `player`, `session` and `realm` variable lasts for one visit to one copy. See [Persistent data](../scripting/persistent-data).
 
 ## Products
 
@@ -71,10 +71,10 @@ Check for script errors, problems listed on **World settings** (checkpoints, tel
 Players already in a copy keep the version they're on until they leave. Tick **Restart its copies now** when publishing, or open **Instances** at the top of the realm's Studio page and press **Restart all instances**. See [Restarting and closing copies](../publishing/publishing-and-versions#restarting-and-closing-copies).
 
 **Do script variables survive a restart?**
-Only saved ones. Variables under `PersistentDataService:` are kept for each player for good; every other variable starts again in each copy. See [Saved variables](../scripting/variables-and-functions#saved-variables-persistentdataservice).
+Only saved ones. Variables under `PersistentDataService:` are kept for each player for good; every other variable starts again in each copy. See [Persistent data](../scripting/persistent-data).
 
 **How do I keep players' coins (or levels) between visits?**
-Declare them under `PersistentDataService:`. See [Saved variables](../scripting/variables-and-functions#saved-variables-persistentdataservice).
+Declare them under `PersistentDataService:`. See [Persistent data](../scripting/persistent-data).
 
 **How do I let players keep their items between visits?**
 Turn on **Players' items kept between visits** on the **World settings** tab, under [Game rules](../studio-page/world-settings#game-rules), then publish.

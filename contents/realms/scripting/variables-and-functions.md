@@ -26,50 +26,15 @@ on checkpoint:
 
 ## Saved variables (PersistentDataService)
 
-To keep a player's values for good (coins, unlocked levels, a best time), declare them under `PersistentDataService:` instead, at the top of any file:
+To keep a player's values for good (coins, unlocked levels, a best time), declare them under `PersistentDataService:` at the top of any file:
 
 ```
 PersistentDataService:
   player coins = 0
   player best_time = 0
-  player rank = "new"
-
-on checkpoint:
-  player.coins += 5
-  send player "You have {player.coins} coins."
 ```
 
-They're used like any other player variable (`player.coins`, `p.coins`). The difference:
-
-| | `player coins = 0` | Under `PersistentDataService:` |
-| --- | --- | --- |
-| Starts at | The default, every visit | Their saved value, or the default the first time |
-| Kept when they leave | No | Yes, for good |
-| Kept between copies and restarts | No | Yes |
-| Kept when you publish a new version | No | Yes |
-
-How it works:
-
-- A player's saved values are loaded **before** `on join:` runs, so `on join:` already sees them.
-- They're saved when the player leaves the realm, and every 2 minutes while they play.
-- Each realm has its own saved data. Another realm can't read yours.
-- The **Studio copy keeps its own test values**, apart from the published realm's. Testing never changes players' data.
-- Only `player` variables can be saved. `session` and `realm` variables always start again.
-
-Changing your scripts:
-
-- **Rename** a saved variable and players start the new name at its default. The old value is kept, so renaming it back brings it back.
-- **Change its kind** (a number to text) and players start at the new default.
-- **Remove** one and its values are kept, unused.
-
-Limits: up to 50 saved variables a realm, and 16 KB of saved data for each player. Text is up to 2,000 characters.
-
-### Resetting saved data
-
-The **Scripts** page has a **Saved player data** section. It shows how many players have saved values. Admins and the Owner can:
-
-- **Clear the Studio copy's test data**: everyone's test values start again.
-- **Reset players' saved data**: everyone in the published realm starts again from the defaults, and loses any [items kept between visits](../studio-page/world-settings#game-rules). This can't be undone. Players in a copy right now save theirs again when they leave, so [restart the copies](../publishing/publishing-and-versions#restarting-and-closing-copies) first.
+They're used like any other player variable, but players start with their saved value instead of the default, in every copy and every version. See [Persistent data](persistent-data) for how it works, testing, resetting, limits and examples.
 
 ## Built-in functions
 

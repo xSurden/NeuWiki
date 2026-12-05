@@ -64,7 +64,7 @@ Good to know:
 
 - Nobody new joins a copy while it counts down.
 - A Studio copy with unsaved changes is saved before it's put away.
-- Script variables start again in the fresh copy, except [saved ones](../scripting/variables-and-functions#saved-variables-persistentdataservice): players' saved values are saved as they're sent out, and loaded again as they come back.
+- Script variables start again in the fresh copy, except [saved ones](../scripting/persistent-data): players' saved values are saved as they're sent out, and loaded again as they come back.
 - You can restart or close once a minute. With no copies loaded, there's nothing to restart.
 - Use it after publishing a fix, or to clear out a copy that went wrong.
 
